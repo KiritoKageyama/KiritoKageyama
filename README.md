@@ -1,32 +1,32 @@
-<a href="https://kiritokageyama.github.io"><img src="https://kiritokageyama.github.io/img/share.jpg" alt="Arin Bansal's portfolio: a black hole drawn in characters" width="100%"></a>
+<a href="https://kiritokageyama.github.io"><img src="https://kiritokageyama.github.io/img/share.jpg?v=2" alt="Arin Bansal's portfolio: a black hole drawn in characters" width="100%"></a>
 
-# I build AI you can check.
+# Arin Bansal
 
-Arin Bansal, computer science student at UPES Dehradun. I work on interpretable machine learning and tools for research.
+Final-year B.Tech in Computer Science (Big Data), UPES Dehradun. Research on interpretable, human-editable machine learning and the evaluation of AI systems. Research intern at IIT Indore (SPML Lab, 2026) and NIT Delhi (2025); two conference papers.
 
 **[Open the portfolio →](https://kiritokageyama.github.io)**
 
-[UIL](https://kiritokageyama.github.io/#uil) · [Reijan](https://kiritokageyama.github.io/#reijan) · [Projects](https://kiritokageyama.github.io/#work) · [Future](https://kiritokageyama.github.io/#future) · [Research](https://kiritokageyama.github.io/#about) · [Résumé](https://kiritokageyama.github.io/resume.html) · [Contact](https://kiritokageyama.github.io/#contact)
+[UIL](https://kiritokageyama.github.io/#uil) · [Reijan](https://kiritokageyama.github.io/#reijan) · [Projects](https://kiritokageyama.github.io/#work) · [Research directions](https://kiritokageyama.github.io/#future) · [Research](https://kiritokageyama.github.io/#about) · [Résumé](https://kiritokageyama.github.io/resume.html) · [Contact](https://kiritokageyama.github.io/#contact)
 
 ---
 
 ## Universal Intelligence Layer
 
-UIL sits on top of an ordinary classifier. It watches each run, works out why the model did well or badly, and keeps what it learns as rules you can read, correct and undo.
+UIL is a meta-learning layer for standard classifiers. It records each training run, mines candidate rules that explain performance, and stores them as a versioned knowledge graph that a person can inspect, edit and roll back.
 
 | | |
 |---|---|
-| **Question** | Can a model improve by studying its own past runs? |
-| **Method** | I ran the system with its learning layer on and off, across datasets and random seeds. |
-| **Finding** | The learned rules did not improve accuracy. The readable, editable model was the useful part. |
+| **Research question** | Does a layer that learns from its own past runs improve held-out accuracy? |
+| **Method** | Ablation with the learning layer enabled and disabled, across four datasets and multiple random seeds. |
+| **Finding** | Exported equations reproduce the model exactly, and expert correction raised accuracy by +0.314 over 147 paired runs (simulated expert). The learning layer alone showed no reliable gain (mean change −0.0079), which focused the work on editable models. |
 
 [Try the editable equation](https://kiritokageyama.github.io/#uil) · [Read the code](https://github.com/KiritoKageyama/uil)
 
 ## Reijan
 
-A research workspace for Windows. Notes, papers, maps and a local AI model in one place. It asks before using a cloud model.
+A local-first research workspace for Windows that integrates notes, literature, concept maps and a local language model. Cloud models are used only with the user’s explicit consent.
 
-Working and in testing. The code is private for now.
+Functional and in testing: about 90,000 lines of code and 107 test files. The source code is private.
 
 [Look around on the portfolio](https://kiritokageyama.github.io/#reijan) · [See the preview on GitHub](https://github.com/KiritoKageyama/reijan-showcase)
 
@@ -51,7 +51,7 @@ More on each one in the [Projects section](https://kiritokageyama.github.io/#wor
 - **Coratia Technologies.** Data science intern, September to October 2023.
 - **UPES Dehradun.** B.Tech in Computer Science (Big Data), 2023 to present.
 
-**Interests:** overseeing AI systems at scale, honest self-reporting by models, evaluating language models, answers grounded in sources, and AI security.
+**Research interests:** scalable oversight, honest self-reporting in language models, evaluation and verification of language models, source-grounded generation, and AI system security.
 
 ---
 
