@@ -38,7 +38,7 @@ Functional and in testing: about 90,000 lines of code and 107 test files. The so
 | **NSHSR** | Identifying molecules from mass spectra | October 2026 to present |
 | **[AutoML Suite](https://github.com/KiritoKageyama/automl-desk-android)** | Automated machine learning on desktop and Android | September 2024 to December 2025 |
 | **[EcoDrive](https://github.com/KiritoKageyama/Eco_Drive)** | Vehicle emissions from an Android phone | May to August 2024 |
-| **PRAGATI-AD** | Dementia screening for rural health centres | 2026, with IISER |
+| **PRAGATI-AD** | Dementia screening for rural health centres | 2026 |
 | **Nexus Play** | Cloud gaming prototype | September to December 2024 |
 | **Quantum Satellite and SAGIN** | Secure keys across space, air and ground networks | January to April 2024 |
 
