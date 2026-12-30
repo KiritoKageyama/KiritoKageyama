@@ -31,7 +31,7 @@ A local-first research workspace for Windows that brings literature search, read
 | **One search across six open indexes** (OpenAlex, Semantic Scholar, arXiv, Crossref, Europe PMC, DOAJ), with .bib and .ris exchange for Zotero, EndNote and Mendeley | A literature search takes one query instead of six websites, and existing libraries move in and out unchanged. |
 | **A source-grounded writing assistant** that proposes one or two sentences from the writer’s own papers and notes | Each suggestion can be traced to a source; lines without a citation, or with a number not in the sources, are flagged. |
 | **Note-level AI permissions** (open, this PC only, hidden), approval before any AI edit, and a request history | The user decides what any model may read or change, and can audit it afterwards. |
-| **On-device grammar checking** with a small local model | Hints appeared about 3.5 seconds after typing stopped in testing, with nothing sent off the PC. |
+| **On-device grammar checking** that underlines mistakes as you type | The suggested fix appears at the word about 0.9 seconds after the last key press, measured in the running app, and nothing is sent off the PC. |
 | **Evidence-gated conclusions and tiered model verification** | A claim is accepted only when checked quotations cover all of it, and exact checks override every model judgement. |
 
 Version 0.6.1, functional and in testing: about 90,000 lines of code and 4,328 automated tests, all passing. The source code is private.
